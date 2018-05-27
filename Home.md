@@ -8,3 +8,9 @@ Welcome to the LABINS wiki! This wiki will serve as an overview of the features 
 - Basemaps
 - Print
 - Toggle Navigation Bar
+
+# Accessory Functionality
+- Search Bar
+- Overview Map
+- Home Button
+- Clear Button
