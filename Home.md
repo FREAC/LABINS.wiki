@@ -2,7 +2,7 @@ Welcome to the LABINS wiki! This wiki will serve as an overview of the features 
 
 # Table of Contents
 
-- [Main Menu](#heading)
+- [Main Menu](#main-menu)
   * [Zoom to Feature](#zoom-to-feature)
     + [Sub-sub-heading](#sub-sub-heading)
   * [Data Query](#data-query)
