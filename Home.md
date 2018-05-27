@@ -15,10 +15,11 @@ Welcome to the LABINS wiki! This wiki will serve as an overview of the features 
 - Home Button
 - Clear Button
 
-- [Title](#heading)
-  * [Sub-heading](#sub-heading)
+- [Main Menu](#heading)
+  * [Zoom to Feature](#sub-heading)
+  * [Data Query](#sub-heading)
     + [Sub-sub-heading](#sub-sub-heading)
-- [Heading](#heading-1)
+- [Accessory Functionality](#heading-1)
   * [Sub-heading](#sub-heading-1)
     + [Sub-sub-heading](#sub-sub-heading-1)
 - [Heading](#heading-2)
