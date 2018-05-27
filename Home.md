@@ -1,6 +1,6 @@
 Welcome to the LABINS wiki! This wiki will serve as an overview of the features included in th new LABINS Data Explorer. 
 
-#Table of Contents
+# Table of Contents
 
 - [Main Menu](#heading)
   * [Zoom to Feature](#zoom-to-feature)
