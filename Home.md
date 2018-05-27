@@ -15,7 +15,7 @@ Welcome to the LABINS wiki! This wiki will serve as an overview of the features 
 - Home Button
 - Clear Button
 
-- [Heading](#heading)
+- [Title](#heading)
   * [Sub-heading](#sub-heading)
     + [Sub-sub-heading](#sub-sub-heading)
 - [Heading](#heading-1)
