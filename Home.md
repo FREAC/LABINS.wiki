@@ -16,9 +16,15 @@ Welcome to the LABINS wiki! This wiki will serve as an overview of the features 
 - Clear Button
 
 - [Main Menu](#heading)
-  * [Zoom to Feature](#sub-heading)
-  * [Data Query](#sub-heading)
+  * [Zoom to Feature](#zoom-to-feature)
     + [Sub-sub-heading](#sub-sub-heading)
+  * [Data Query](#data-query)
+  * [Identify Results](#identify-results)
+  * [Legend](#legend)
+  * [Basemaps](#basemaps)
+  * [Print](#print)
+  * [Toggle Navigation Bar](#toggle-navigation-bar)
+
 - [Accessory Functionality](#heading-1)
   * [Sub-heading](#sub-heading-1)
     + [Sub-sub-heading](#sub-sub-heading-1)
