@@ -12,7 +12,7 @@ Welcome to the LABINS wiki! This wiki will serve as an overview of the features 
   * [Print](#print)
   * [Toggle Navigation Bar](#toggle-navigation-bar)
 
-- [Accessory Functionality](#heading-1)
+- [Accessory Functionality](#accessory-functionality)
   * [Search Bar](#search-bar)
     + [Sub-sub-heading](#sub-sub-heading)
   * [Overview Map](#overview-map)
