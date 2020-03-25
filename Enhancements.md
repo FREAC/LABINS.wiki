@@ -1,0 +1,21 @@
+## Summary of Branches for LABINS update effort
+
+
+### Enhancements branch
+* measurement pane is now at the bottom left corner and stays visible after measurement triggers identify
+* disable zoom but maintain highlight on identify
+* coordinate conversion changes
+    - default conversion widget to expanded when user opens
+    - add feet and meter based coordinate systems for FL state plane N, E, W
+
+* hot fix for 3 word quad name on tide interpolation points, this fixes a url for the approval form download on tide interpolation points where the quad name was > 2 words
+
+
+Summary of new CCR branch
+	- use new CCR service that also utilizes related features
+	- dynamically add CCR documents in an order of smallest doc number to largest doc number
+	- once this service is put into the general cabins service, there will be a bit of an effort to integrate it into the cabins map. 
+
+In progress
+	- basemap slider -  have a preliminary version done, trying to make it more dynamic to allow the user to choose a variable amount of ticks for the slider and have full control over which basemaps that the user wants to display
+	- slide widget to swipe all layers on/off
