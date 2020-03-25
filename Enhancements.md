@@ -12,10 +12,10 @@
 
 
 ## Summary of new CCR branch
-	- use new CCR service that also utilizes related features
-	- dynamically add CCR documents in an order of smallest doc number to largest doc number
-	- once this service is put into the general cabins service, there will be a bit of an effort to integrate it into the cabins map. 
+* use new CCR service that also utilizes related features
+* dynamically add CCR documents in an order of smallest doc number to largest doc number
+* once this service is put into the general cabins service, there will be a bit of an effort to integrate it into the cabins map. 
 
-In progress
-	- basemap slider -  have a preliminary version done, trying to make it more dynamic to allow the user to choose a variable amount of ticks for the slider and have full control over which basemaps that the user wants to display
+## In progress
+* basemap slider -  have a preliminary version done, trying to make it more dynamic to allow the user to choose a variable amount of ticks for the slider and have full control over which basemaps that the user wants to display
 	- slide widget to swipe all layers on/off
