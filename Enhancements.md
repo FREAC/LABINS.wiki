@@ -11,7 +11,7 @@
 * hot fix for 3 word quad name on tide interpolation points, this fixes a url for the approval form download on tide interpolation points where the quad name was > 2 words
 
 
-Summary of new CCR branch
+## Summary of new CCR branch
 	- use new CCR service that also utilizes related features
 	- dynamically add CCR documents in an order of smallest doc number to largest doc number
 	- once this service is put into the general cabins service, there will be a bit of an effort to integrate it into the cabins map. 
