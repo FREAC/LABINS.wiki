@@ -18,4 +18,4 @@
 
 ## In progress
 * basemap slider -  have a preliminary version done, trying to make it more dynamic to allow the user to choose a variable amount of ticks for the slider and have full control over which basemaps that the user wants to display
-	- slide widget to swipe all layers on/off
+* slide widget to swipe all layers on/off
