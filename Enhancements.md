@@ -3,6 +3,7 @@
 
 ### Enhancements branch
 * measurement pane is now at the bottom left corner and stays visible after measurement triggers identify
+    - There's still an issue with this, more than 1 measurement can be on the screen at one time, if the identify box is checked, then all points within all active boxes should be identified
 * disable zoom but maintain highlight on identify
 * coordinate conversion changes
     - default conversion widget to expanded when user opens
