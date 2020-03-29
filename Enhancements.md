@@ -19,4 +19,7 @@
 
 ## In progress
 * basemap slider -  have a preliminary version done, trying to make it more dynamic to allow the user to choose a variable amount of ticks for the slider and have full control over which basemaps that the user wants to display
-* slide widget to swipe all layers on/off
+* swipe widget to swipe all layers on/off
+* refactor overview map to get rid of totally coded workaround and incorporate a widget
+  - add a minimize overviewmap option (maybe) 
+* upgrade to latest version of the JavaScript API (4.14) (necessary for swipe widget and other future enhancements)
